@@ -1,0 +1,20 @@
+# depslib dependency file v1.0
+1784402825 source:c:\users\excalibur\documents\new codes\console calculator\calculator.c
+	<math.h>
+	"calculator.h"
+
+1784402819 c:\users\excalibur\documents\new codes\console calculator\calculator.h
+
+1784403472 source:c:\users\excalibur\documents\new codes\console calculator\history.c
+	<stdio.h>
+	<time.h>
+	"history.h"
+
+1784403462 c:\users\excalibur\documents\new codes\console calculator\history.h
+
+1784403416 source:c:\users\excalibur\documents\new codes\console calculator\main.c
+	<stdio.h>
+	<stdlib.h>
+	"calculator.h"
+	"history.h"
+
